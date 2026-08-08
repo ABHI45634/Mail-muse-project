@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+google-generativeai
+PyPDF2
+spacy
+python-dotenv
+Flask-Cors
